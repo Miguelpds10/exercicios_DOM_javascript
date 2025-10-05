@@ -4,7 +4,7 @@
   <p>Esse repositório tem a resolução de 5 exercícios de JavaScript usando DOM com o HTML e o CSS</p>
   <h3>Contador Simples</h3>
   <ol>
-    <li>Crie um elemento <h2> que começa com o texto "0"</li>
+    <li>Crie um elemento que começa com o texto "0"</li>
     <li>Crie dois botões: um com o texto "Incrementar" e outro com "Resetar".</li>
     <li>Ao clicar em "Incrementar", o número no <h2> deve aumentar em 1.</li>
     <li>Ao clicar em "Resetar", o número no <h2> deve voltar para 0.</li>
