@@ -37,7 +37,7 @@
   <ol>
     <li>Crie um input type="text" onde o usuário pode digitar uma nova tarefa.</li>
     <li>Crie um button "Adicionar Tarefa".</li>
-    <li>Crie uma lista não ordenada (<ul>) vazia.</li>
-    <li>Quando o botão for clicado: a. Pegue o texto do input. b. Crie um novo elemento <li> usando document.createElement('li'). c. Defina o textContent do novo <li> com o texto da tarefa. d. Adicione o novo <li> à <ul> usando lista.appendChild(novoItem). e. (Opcional) Limpe o campo de input depois de adicionar a tarefa</li>
+    <li>Crie uma lista não ordenada ul vazia.</li>
+    <li>Quando o botão for clicado: a. Pegue o texto do input. b. Crie um novo elemento li usando document.createElement('li'). c. Defina o textContent do novo li com o texto da      tarefa d. Adicione o novo li à ul usando lista.appendChild(novoItem). e. Opcional Limpe o campo de input depois de adicionar a tarefa.</li>
   </ol>  
 </html>
